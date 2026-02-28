@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# Web Tasarımı ve Programlama - LAB 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 👤 Öğrenci Bilgileri
 
-Currently, two official plugins are available:
+**Ad Soyad:** Abdullah Can Tekin
+**Öğrenci No:** 235541067
+**Bölüm:** Yazılım Mühendisliği (3. Sınıf)
+**Üniversite:** Fırat Üniversitesi
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Proje Açıklaması
 
-## React Compiler
+Bu proje, Web Tasarımı ve Programlama dersi LAB-1 kapsamında React + Vite + TypeScript kullanılarak oluşturulmuş ilk kurulum projesidir. Proje kapsamında modern web geliştirme ortamı hazırlanmış ve Git/GitHub ile temel versiyon kontrol adımları uygulanmıştır.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Ekran Görüntüsü
 
-## Expanding the ESLint configuration
+![Lab-1 Ekran Görüntüsü](ekran.png)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Kullanılan Teknolojiler
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React 18
+- TypeScript
+- Vite
+- Git & GitHub
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🏗 Yapılan İşlemler
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**1️⃣ Proje Kurulumu**
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- Vite kullanılarak React + TypeScript projesi oluşturuldu.
+- Gerekli bağımlılıklar yüklendi.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**2️⃣ Arayüz Düzenlemesi**
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- `src/App.tsx` içerisindeki varsayılan Vite kodları temizlendi.
+- Ekrana kişisel bilgiler (Ad, Soyad, Öğrenci No) eklendi.
+- Sayfa içeriği ortalanarak temel stil düzenlemeleri yapıldı.
+
+**3️⃣ Git Süreci**
+
+- Proje yerel Git deposu haline getirildi (`git init`).
+- `feature/personalize-ui` adında yeni bir branch oluşturuldu.
+- Conventional commit mesaj formatına (feat, chore, docs) uygun commit'ler atıldı.
+- Proje başarılı bir şekilde GitHub'a push edildi.
+
+## ▶️ Projeyi Çalıştırma
+
+```bash
+npm install
+npm run dev
 ```
